@@ -1,6 +1,6 @@
 @extends('layout.app')
-@section('titre', 'Noutta sarl - About')
-
+@section('title', 'Noutta sarl - About')
+@section('meta_description', 'En savoir plus sur NOUTTA Sarl et notre histoire.')
 @section('contenu')
     <!-- Page Header Start -->
     <div class="container-fluid page-header mb-5 wow fadeIn" data-wow-delay="0.1s">
@@ -46,8 +46,8 @@
                         <div class="tab-content" id="nav-tabContent">
                             <div class="tab-pane fade show active" id="nav-story" role="tabpanel"
                                 aria-labelledby="nav-story-tab">
-                                <p>NOUTTA Sarl propose des prestations accessibles et adaptées aux besoins des particuliers, entreprises et établissements.</p>
-                                <p class="mb-0">Nous facilitons vos démarches grâce à des équipes présentes à Ambam et à Kribi.</p>
+                                <p>Depuis 2015, NOUTTA Sarl accompagne particuliers, entreprises et étudiants avec des services fiables en vue de simplifier leurs démarches fiscales.</p>
+                                <p class="mb-0">Créée par Mr. NOUTTA TCHOUNDJEN DERRICK HERMAN, NOUTTA Sarl s'engage à fournir des solutions fiscales efficaces et adaptées à chaque client.</p>
                             </div>
                             <div class="tab-pane fade" id="nav-mission" role="tabpanel"
                                 aria-labelledby="nav-mission-tab">
@@ -55,8 +55,8 @@
                                 <p class="mb-0">Nous facilitons vos démarches grâce à des équipes présentes à Ambam et à Kribi.</p>
                             </div>
                             <div class="tab-pane fade" id="nav-vision" role="tabpanel" aria-labelledby="nav-vision-tab">
-                                <p>NOUTTA Sarl propose des prestations accessibles et adaptées aux besoins des particuliers, entreprises et établissements.</p>
-                                <p class="mb-0">Nous facilitons vos démarches grâce à des équipes présentes à Ambam et à Kribi.</p>
+                                <p>Nous sommes convaincus qu'une conformité fiscale est nécessaire pour exercer librement sur le territoire camerounais.</p>
+                                <p class="mb-0">Nos services supplémentaires sont conçus pour répondre à vos besoins spécifiques.</p>
                             </div>
                         </div>
                     </div>
@@ -87,7 +87,7 @@
                                 </div>
                                 <div class="ps-3">
                                     <h4>Une équipe disponible</h4>
-                                    <span>Des tarifs clairement communiqués avant chaque prestation.</span>
+                                    <span>Un personnel qui s'engage à vous fournir des services de qualité.</span>
                                 </div>
                                 <div class="border-end d-none d-lg-block"></div>
                             </div>
@@ -102,7 +102,7 @@
                                 </div>
                                 <div class="ps-3">
                                     <h4>Contact téléphonique</h4>
-                                    <span>Des tarifs clairement communiqués avant chaque prestation.</span>
+                                    <span>Nous sommes joignables par apples, mails, whatsApp ou sms.</span>
                                 </div>
                             </div>
                         </div>

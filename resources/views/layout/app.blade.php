@@ -3,10 +3,11 @@
 
 <head>
     <meta charset="utf-8">
-    <title>@yield('titre', 'Noutta Sarl — Votre Partenaire de Confiance')</title>
+    <title>@yield('title', 'Noutta Sarl — Votre Partenaire de Confiance')</title>
+    
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="" name="keywords">
-    <meta content="" name="description">
+    <meta content="@yield('meta_description', 'NOUTTA Sarl est votre partenaire de confiance pour tous vos besoins en services et solutions digitales.')" name="description">
 
     <!-- Favicon -->
     <link href="{{ asset('img/noutta_sarl.png') }}" rel="icon">
@@ -68,17 +69,7 @@
                 <div class="navbar-nav ms-auto p-4 p-lg-0">
                     <a href="{{ route('home') }}" class="nav-item nav-link active">Accueil</a>
                     <a href="{{ route('about') }}" class="nav-item nav-link">À propos</a>
-                    <!-- <a href="service.html" class="nav-item nav-link">Services</a>
-                    <div class="nav-item dropdown">
-                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Autres pages</a>
-                        <div class="dropdown-menu border-light m-0">
-                            <a href="project.html" class="dropdown-item">Nos solutions</a>
-                            <a href="feature.html" class="dropdown-item">Nos engagements</a>
-                            <a href="team.html" class="dropdown-item">Notre équipe</a>
-                            <a href="testimonial.html" class="dropdown-item">Témoignages</a>
-                            <a href="404.html" class="dropdown-item">Erreur 404</a>
-                        </div>
-                    </div> -->
+                    <a href="{{ route('stages') }}" class="nav-item nav-link">Stages</a>
                     <a href="{{ route('contact') }}" class="nav-item nav-link">Contact</a>
                 </div>
                 <div class="d-none d-lg-flex ms-2">
@@ -139,6 +130,7 @@
                 <div class="col-lg-2 col-md-6">
                     <h4 class="text-white mb-4">Liens utiles</h4>
                     <a class="btn btn-link" href="{{ route('about') }}">À propos</a>
+                    <a class="btn btn-link" href="{{ route('stages') }}">Stages</a>
                     <a class="btn btn-link" href="service.html">Nos services</a>
                     <a class="btn btn-link" href="project.html">Nos solutions</a>
                     <a class="btn btn-link" href="{{ route('contact') }}">Nous contacter</a>

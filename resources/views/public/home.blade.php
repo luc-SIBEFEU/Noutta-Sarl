@@ -80,8 +80,8 @@
                         <div class="tab-content" id="nav-tabContent">
                             <div class="tab-pane fade show active" id="nav-story" role="tabpanel"
                                 aria-labelledby="nav-story-tab">
-                                <p>NOUTTA Sarl propose des prestations accessibles et adaptées aux besoins des particuliers, entreprises et établissements.</p>
-                                <p class="mb-0">Nous facilitons vos démarches grâce à des équipes présentes à Ambam et à Kribi.</p>
+                                <p>Depuis 2015, NOUTTA Sarl accompagne particuliers, entreprises et étudiants avec des services fiables en vue de simplifier leurs démarches fiscales.</p>
+                                <p class="mb-0">Créée par Mr. NOUTTA TCHOUNDJEN DERRICK HERMAN, NOUTTA Sarl s'engage à fournir des solutions fiscales efficaces et adaptées à chaque client.</p>
                             </div>
                             <div class="tab-pane fade" id="nav-mission" role="tabpanel"
                                 aria-labelledby="nav-mission-tab">
@@ -89,8 +89,8 @@
                                 <p class="mb-0">Nous facilitons vos démarches grâce à des équipes présentes à Ambam et à Kribi.</p>
                             </div>
                             <div class="tab-pane fade" id="nav-vision" role="tabpanel" aria-labelledby="nav-vision-tab">
-                                <p>NOUTTA Sarl propose des prestations accessibles et adaptées aux besoins des particuliers, entreprises et établissements.</p>
-                                <p class="mb-0">Nous facilitons vos démarches grâce à des équipes présentes à Ambam et à Kribi.</p>
+                                <p>Nous sommes convaincus qu'une conformité fiscale est nécessaire pour exercer librement sur le territoire camerounais.</p>
+                                <p class="mb-0">Nos services supplémentaires sont conçus pour répondre à vos besoins spécifiques.</p>
                             </div>
                         </div>
                     </div>
@@ -136,7 +136,7 @@
                                 </div>
                                 <div class="ps-3">
                                     <h4>Contact</h4>
-                                    <span>Nous sommes joignables par apples, mails ou sms.</span>
+                                    <span>Nous sommes joignables par apples, mails, whatsApp ou sms.</span>
                                 </div>
                             </div>
                         </div>
@@ -236,7 +236,7 @@
             </div>
             <div class="row g-4 wow fadeInUp" data-wow-delay="0.3s">
                 <div class="col-lg-4">
-                    <div class="nav nav-pills d-flex justify-content-between w-100 h-100 me-4">
+                    <div class="nav nav-pills d-flex justify-content-between w-100 h-125 me-4">
                         <button class="nav-link w-100 d-flex align-items-center text-start border p-4 mb-4 active"
                             data-bs-toggle="pill" data-bs-target="#home-service-1" type="button">
                             <h5 class="m-0"><i class="fa fa-bars text-primary me-3"></i>Impôts et douanes</h5>
@@ -249,9 +249,13 @@
                             data-bs-toggle="pill" data-bs-target="#home-service-3" type="button">
                             <h5 class="m-0"><i class="fa fa-bars text-primary me-3"></i>Transport et logistique</h5>
                         </button>
-                        <button class="nav-link w-100 d-flex align-items-center text-start border p-4 mb-0"
+                        <button class="nav-link w-100 d-flex align-items-center text-start border p-4 mb-4"
                             data-bs-toggle="pill" data-bs-target="#home-service-4" type="button">
                             <h5 class="m-0"><i class="fa fa-bars text-primary me-3"></i>Secrétariat bureautique</h5>
+                        </button>
+                        <button class="nav-link w-100 d-flex align-items-center text-start border p-4 mb-0"
+                            data-bs-toggle="pill" data-bs-target="#home-service-5" type="button">
+                            <h5 class="m-0"><i class="fa fa-bars text-primary me-3"></i>Informatique</h5>
                         </button>
                     </div>
                 </div>
@@ -312,6 +316,22 @@
                                 </div>
                             </div>
                         </div>
+                        <div class="tab-pane fade" id="home-service-5">
+                            <div class="row g-4">
+                                <div class="col-md-6" style="min-height: 350px;">
+                                    <div class="position-relative h-100">
+                                        <img class="position-absolute rounded w-100 h-100" src="img/service-5.jpeg" style="object-fit: cover;" alt="Informatique">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3 class="mb-4">Solutions digitales</h3>
+                                    <p class="mb-4">NOUTTA Sarl vous aide à concevoir et mettre en œuvre des solutions digitales pour votre entreprise.</p>
+                                    <p><i class="fa fa-check text-primary me-3"></i>Hébergement de données sécurisé</p>
+                                    <p><i class="fa fa-check text-primary me-3"></i>Reférencement en ligne</p>
+                                    <p><i class="fa fa-check text-primary me-3"></i>Applications web personnalisées</p>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -331,42 +351,44 @@
                             </p>
                             <h1 class="display-5 mb-5">Demandez à être rappelé</h1>
                         </div>
+                        <form method="POST" action="{{ route('contact.send') }}">
+                            @csrf
+                            @include('public.partials.form-feedback')
                         <div class="row g-3">
                             <div class="col-sm-6">
                                 <div class="form-floating">
-                                    <input type="text" class="form-control" id="name" placeholder="Votre nom">
-                                    <label for="name">Votre nom</label>
+                                    <input type="text" class="form-control" id="callback-name" name="name" value="{{ old('name') }}" placeholder="Votre nom" required>
+                                    <label for="callback-name">Votre nom</label>
                                 </div>
                             </div>
                             <div class="col-sm-6">
                                 <div class="form-floating">
-                                    <input type="email" class="form-control" id="mail" placeholder="Votre e-mail">
+                                    <input type="email" class="form-control" id="mail" name="email" value="{{ old('email') }}" placeholder="Votre e-mail" required>
                                     <label for="mail">Votre e-mail</label>
                                 </div>
                             </div>
                             <div class="col-sm-6">
                                 <div class="form-floating">
-                                    <input type="text" class="form-control" id="mobile" placeholder="Votre téléphone">
+                                    <input type="tel" class="form-control" id="mobile" name="phone" value="{{ old('phone') }}" placeholder="Votre téléphone">
                                     <label for="mobile">Votre téléphone</label>
                                 </div>
                             </div>
                             <div class="col-sm-6">
                                 <div class="form-floating">
-                                    <input type="text" class="form-control" id="subject" placeholder="Objet">
+                                    <input type="text" class="form-control" id="callback-subject" name="subject" value="{{ old('subject') }}" placeholder="Objet" required>
                                     <label for="subject">Objet</label>
                                 </div>
                             </div>
                             <div class="col-12">
-                                <div class="form-floating">
-                                    <textarea class="form-control" placeholder="Laissez votre message ici" id="message"
-                                        style="height: 100px"></textarea>
-                                    <label for="message">Message</label>
-                                </div>
+                                <label for="callback-message" class="form-label">Message</label>
+                                <textarea class="form-control" placeholder="Laissez votre message ici" id="callback-message" name="message"
+                                    style="height: 100px" required>{{ old('message') }}</textarea>
                             </div>
                             <div class="col-12 text-center">
                                 <button class="btn btn-primary w-100 py-3" type="submit">Envoyer la demande</button>
                             </div>
                         </div>
+                        </form>
                     </div>
                 </div>
             </div>

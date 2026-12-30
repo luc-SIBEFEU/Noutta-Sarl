@@ -1,5 +1,7 @@
 @extends('layout.app')
-@section('titre', 'Noutta sarl - server error')
+@section('title', 'Noutta sarl - Server Error')
+@section('meta_description', 'Une erreur est survenue sur le serveur.')
+
 @section('contenu')
     <!-- Page Header Start -->
     <div class="container-fluid page-header mb-5 wow fadeIn" data-wow-delay="0.1s">

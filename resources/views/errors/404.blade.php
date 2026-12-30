@@ -1,5 +1,7 @@
 @extends('layout.app')
-@section('titre', 'Noutta sarl - Page Not Found')
+@section('title', 'Noutta sarl - Page Not Found')
+@section('meta_description', 'La page que vous recherchez n’existe pas.')
+
 @section('contenu')
     <!-- Page Header Start -->
     <div class="container-fluid page-header mb-5 wow fadeIn" data-wow-delay="0.1s">
